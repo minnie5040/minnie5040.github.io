@@ -16,5 +16,45 @@
     "url": "https://minnie5040.github.io/weekly-notes/",
     "repo": "minnie5040/weekly-notes",
     "shot": "shots/weekly-notes.png"
+  },
+  {
+    "name": "대사 사고!",
+    "desc": "친구들과 비밀 방에서 즐기는 즉흥 대화 카드 게임",
+    "info": "게임 · ChatGPT Sites",
+    "adult": false,
+    "url": "https://daesa-sago.creamyeft16384.chatgpt.site",
+    "repo": ""
+  },
+  {
+    "name": "KUJI / 쿠지",
+    "desc": "티켓을 직접 뜯는 무료 쿠지 시뮬레이터",
+    "info": "게임 · ChatGPT Sites",
+    "adult": false,
+    "url": "https://kuji-peel-orange.creamyeft16384.chatgpt.site",
+    "repo": ""
+  },
+  {
+    "name": "노답의숲 다이어리+",
+    "desc": "동물의 숲 도감과 플레이를 관리하는 다이어리",
+    "info": "서비스 · ChatGPT Sites",
+    "adult": false,
+    "url": "https://island-note-sm2612.creamyeft16384.chatgpt.site",
+    "repo": ""
+  },
+  {
+    "name": "Folio · 기획 검토",
+    "desc": "아이디어와 기획을 정리하는 작업 공간",
+    "info": "작업실 · ChatGPT Sites",
+    "adult": false,
+    "url": "https://folio-spec-desk.creamyeft16384.chatgpt.site",
+    "repo": ""
+  },
+  {
+    "name": "Folio · 이야기 작업실",
+    "desc": "네 가지 화면으로 같은 이야기를 이어가는 개인용 작업실",
+    "info": "작업실 · ChatGPT Sites",
+    "adult": false,
+    "url": "https://folio-story-desk-sumin-x47.creamyeft16384.chatgpt.site",
+    "repo": ""
   }
 ]
