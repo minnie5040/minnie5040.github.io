@@ -40,21 +40,5 @@
     "adult": false,
     "url": "https://island-note-sm2612.creamyeft16384.chatgpt.site",
     "repo": ""
-  },
-  {
-    "name": "Folio · 기획 검토",
-    "desc": "아이디어와 기획을 정리하는 작업 공간",
-    "info": "작업실 · ChatGPT Sites",
-    "adult": false,
-    "url": "https://folio-spec-desk.creamyeft16384.chatgpt.site",
-    "repo": ""
-  },
-  {
-    "name": "Folio · 이야기 작업실",
-    "desc": "네 가지 화면으로 같은 이야기를 이어가는 개인용 작업실",
-    "info": "작업실 · ChatGPT Sites",
-    "adult": false,
-    "url": "https://folio-story-desk-sumin-x47.creamyeft16384.chatgpt.site",
-    "repo": ""
   }
 ]
