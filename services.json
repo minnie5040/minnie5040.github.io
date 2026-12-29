@@ -6,8 +6,7 @@
     "adult": true,
     "url": "https://minnie5040.github.io/text-reply-party/",
     "repo": "minnie5040/text-reply-party",
-    "shot": "shots/text-reply-party.png",
-    "color": "#ffd23f"
+    "shot": "shots/text-reply-party.png"
   },
   {
     "name": "주간 업무 정리",
@@ -16,7 +15,6 @@
     "adult": false,
     "url": "https://minnie5040.github.io/weekly-notes/",
     "repo": "minnie5040/weekly-notes",
-    "shot": "shots/weekly-notes.png",
-    "color": "#ff8f6b"
+    "shot": "shots/weekly-notes.png"
   }
 ]
